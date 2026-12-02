@@ -4,6 +4,8 @@
 #include <string>
 #include <vector>
 #include <fstream>
+#include <cstring>
+#include <stdint.h>
 
 std::vector<std::string> split(std::string input, char splitter);
 

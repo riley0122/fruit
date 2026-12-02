@@ -3,6 +3,7 @@
 
 #include <string>
 #include <fstream>
+#include <stdint.h>
 #ifdef DEBUG
 #include <iostream>
 #endif
